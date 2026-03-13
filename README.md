@@ -1,0 +1,1 @@
+Simple program to calculate optimal gear ratios when using a machine with pulleys. This allows me to buy the right pulleys for a given purpose, such as a lathe.
